@@ -1,4 +1,5 @@
 ### 포스팅
+---
 
 * GET -> [/posts](https://github.com/advWebP-8team-LEGO/advWebP/wiki/%5BGET%5D-%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 * GET -> [/posts/board](https://github.com/advWebP-8team-LEGO/advWebP/wiki/%5BGET%5D--%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
