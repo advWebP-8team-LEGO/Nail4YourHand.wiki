@@ -2,21 +2,17 @@
 
 |메서드|경로|짧은 설명|
 |--|--|--|
-|GET|/posts/board|게시글 불러오기|
+|POST|/posts|게시물 업로드|
 
 ### 요청 헤더
 ```
-Content-Type: application/json
+Content-Type: multipart/form-data
 ```
 
-### 요청쿼리
+### 요청
 |key|설명|타입|비고|
 |--|--|--|--|
-|standardOfSort|sort 방식|String|
+|image|업로드할 게시물|File|유저 세션 필요|
 
-### 응답 바디
-|key|설명|타입|비고|
-|--|--|--|--|
-|posts|모든 게시물에 대한 정보|Array|
-|currentUserId|현재 로그인되어 있는 유저|String|세션에서 가져옴|
-|likedArr|현재 유저가 좋아요한 게시물|Array|유저정보 세션에서 가져옴|
+### 응답
+응답 -> 게시물 업로드 후 커뮤니티 페이지로 redirect
