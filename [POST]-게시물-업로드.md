@@ -15,4 +15,4 @@ Content-Type: multipart/form-data
 |image|업로드할 게시물|File|유저 세션 필요|
 
 ### 응답
-응답 -> 게시물 업로드 후 커뮤니티 페이지로 redirect
+**게시물 업로드 후 Redirect -> Community.html**
