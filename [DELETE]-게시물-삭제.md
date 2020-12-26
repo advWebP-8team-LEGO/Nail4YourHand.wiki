@@ -12,7 +12,7 @@ Content-Type: application/json
 ### 요청 파라미터
 |key|설명|타입|비고|
 |--|--|--|--|
-|id|포스팅 아이디|String|
+|id|Post 아이디|String|
 
 ### 응답 
 Posting Delete
